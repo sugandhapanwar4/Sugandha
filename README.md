@@ -7,16 +7,14 @@ I specialize in riverine biogeochemistry, focusing on carbon, nutrient, and trac
 I developed a Python-based model to differentiate between **Natural Chemical Weathering** and **Human-Induced Pollution** using weekly data.
 
 ### Key Visualization
-![Ganga Geochemical Model](https://github.com/Sugandha/Ganga-Geochemistry-Rishikesh-2020/blob/main/Ganga_Geochem_2020.png?raw=true)
+![Ganga Geochemical Model](https://github.com/sugandhapanwar4/Ganga-Pollution-Rishikesh/blob/main/Ganga_Geochem_2020.png)
 
 ### 🔬 Research Insights
 * **% Pollution Index:** Calculated as $\frac{Cl + NO_3 + SO_4}{Cl + NO_3 + SO_4 + HCO_3} \times 100$ (in meq).
 * **Seasonal Contrast:** Monsoon samples (G10–G27) show significantly higher variability in the $Na/Cl$ ratio compared to Pre-monsoon baseflow.
 * **Human Control:** The median threshold (dashed line) successfully identifies periods where urban runoff overrides geogenic signatures.
 
-[📂 View the Data & Code here](https://github.com/YOUR_USERNAME/Ganga-Geochemistry-Rishikesh-2020)
-
----
+[📂 View the Data & Code here](https://github.com/Sugandha/Ganga-Pollution-Rishikesh)
 
 ## 🛠️ Technical Toolkit
 * **Languages:** Python (Pandas, Seaborn, Scikit-learn)
