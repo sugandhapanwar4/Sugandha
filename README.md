@@ -1,5 +1,5 @@
 # Hi, I'm Sugandha Panwar 👋
-### Environmental Geochemist | Research Scientist
+### Environmental Geochemist
 
 I specialize in riverine biogeochemistry, focusing on carbon, nutrient, and trace element dynamics and anthropogenic impacts across riverine and terrestrial–aquatic systems.
 
