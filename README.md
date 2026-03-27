@@ -14,7 +14,7 @@ I developed a Python-based model to differentiate between **Natural Chemical Wea
 * **Seasonal Contrast:** Monsoon samples (G10–G27) show significantly higher variability in the $Na/Cl$ ratio compared to Pre-monsoon baseflow.
 * **Human Control:** The median threshold (dashed line) successfully identifies periods where urban runoff overrides geogenic signatures.
 
-[📂 View the Data & Code here](https://github.com/Sugandha/Ganga-Pollution-Rishikesh)
+[📂 View the Data & Code here](https://github.com/sugandhapanwar4/Ganga-Pollution-Rishikesh)
 
 ## 🛠️ Technical Toolkit
 * **Languages:** Python (Pandas, Seaborn, Scikit-learn)
